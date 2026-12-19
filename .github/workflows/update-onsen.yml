@@ -1,0 +1,39 @@
+name: Update Edo Onsen
+
+on:
+  schedule:
+    # Daily at 14:00 UTC (7:00 AM America/Phoenix)
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  steep:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Edo Onsen SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_onsen.py --output assets/onsen.svg
+
+      - name: Commit updated SVG if changed
+        run: |
+          if git diff --quiet assets/onsen.svg; then
+            echo "No changes to assets/onsen.svg"
+            exit 0
+          fi
+          git config user.name "noblebrown-69"
+          git config user.email "247899221+noblebrown-69@users.noreply.github.com"
+          git add assets/onsen.svg
+          git commit -m "chore: steep onsen stats"
+          git push
