@@ -622,13 +622,13 @@
     <text class="mono" x="588" y="109" font-size="12.5" font-weight="700" fill="#f0a04b">soaking &amp; shipping</text>
 
     <text class="mono" x="482" y="137" font-size="11.5" fill="#8f8575">THIS WEEK</text>
-    <text class="mono" x="588" y="137" font-size="12.5" font-weight="700" fill="#f4ede0">82 <tspan font-weight="400" font-size="11" fill="#998f80">contributions</tspan></text>
+    <text class="mono" x="588" y="137" font-size="12.5" font-weight="700" fill="#f4ede0">66 <tspan font-weight="400" font-size="11" fill="#998f80">contributions</tspan></text>
 
     <text class="mono" x="482" y="165" font-size="11.5" fill="#8f8575">STREAK</text>
-    <text class="mono" x="588" y="165" font-size="12.5" font-weight="700" fill="#e6b95c">31 days</text>
+    <text class="mono" x="588" y="165" font-size="12.5" font-weight="700" fill="#e6b95c">32 days</text>
 
     <text class="mono" x="482" y="193" font-size="11.5" fill="#8f8575">LAST YEAR</text>
-    <text class="mono" x="588" y="193" font-size="12.5" font-weight="700" fill="#f4ede0">1,161 <tspan font-weight="400" font-size="11" fill="#998f80">contributions</tspan></text>
+    <text class="mono" x="588" y="193" font-size="12.5" font-weight="700" fill="#f4ede0">1,168 <tspan font-weight="400" font-size="11" fill="#998f80">contributions</tspan></text>
 
     <!-- Water Temp Meter -->
     <text class="mono" x="482" y="220" font-size="11" fill="#8f8575">WATER TEMP</text>
